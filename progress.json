@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 287,
+  "current_day": 288,
   "phonics": {
     "progression": [
       "S",
@@ -350,7 +350,8 @@
       "point-to-words",
       "who-what-where-questions",
       "feelings-in-stories",
-      "feelings-in-stories"
+      "feelings-in-stories",
+      "favorite-book-revisit"
     ],
     "current_index": 0,
     "books_read": [
@@ -379,12 +380,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "-zbpkgb",
-      "-kg85v4",
-      "2qvsf6",
-      "-yi1onw",
-      "-87vknw",
-      "-yi1onw",
       "-18ggzd",
       "il3pt0",
       "c02xxf",
@@ -407,7 +402,13 @@
       "ycxga8",
       "-j0fvl8",
       "euaeef",
-      "-stt7ag"
+      "-stt7ag",
+      "-yi1onw",
+      "wlk1wd",
+      "il3pt0",
+      "gixxy9",
+      "k6e7qn",
+      "-6o69mx"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2131,7 +2132,13 @@
       "ycxga8",
       "-j0fvl8",
       "euaeef",
-      "-stt7ag"
+      "-stt7ag",
+      "-yi1onw",
+      "wlk1wd",
+      "il3pt0",
+      "gixxy9",
+      "k6e7qn",
+      "-6o69mx"
     ]
   },
   "worksheets_assigned": [
@@ -2144,63 +2151,7 @@
     "https://www.education.com/worksheets/preschool/",
     "https://www.k5learning.com/free-preschool-kindergarten-worksheets/simple-math"
   ],
-  "brain_quest_used": [
-    4,
-    19,
-    41,
-    53,
-    28,
-    38,
-    0,
-    10,
-    49,
-    3,
-    27,
-    35,
-    58,
-    44,
-    2,
-    34,
-    42,
-    14,
-    51,
-    24,
-    6,
-    13,
-    37,
-    45,
-    9,
-    59,
-    1,
-    36,
-    7,
-    29,
-    46,
-    57,
-    30,
-    15,
-    5,
-    8,
-    31,
-    20,
-    55,
-    11,
-    56,
-    32,
-    26,
-    12,
-    47,
-    43,
-    33,
-    22,
-    54,
-    18,
-    16,
-    50,
-    40,
-    21,
-    39
-  ],
+  "brain_quest_used": [],
   "history": [
     {
       "day": 1,
@@ -5071,6 +5022,16 @@
       "reading_topic": "point-to-words",
       "book": "The Little Red Hen",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/numbers-counting"
+    },
+    {
+      "day": 288,
+      "date": "2026-11-30",
+      "focus": "reading",
+      "letter": "Q",
+      "maths_topic": "shape-hunt",
+      "reading_topic": "retell-with-toys",
+      "book": "Brave Irene",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
     }
   ]
 }
