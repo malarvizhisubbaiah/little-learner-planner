@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 289,
+  "current_day": 290,
   "phonics": {
     "progression": [
       "S",
@@ -213,7 +213,8 @@
       "shapes-triangle-rectangle",
       "number-bonds-to-5",
       "addition-with-objects-to-3",
-      "number-writing-1-5"
+      "number-writing-1-5",
+      "patterns-AABB"
     ],
     "current_index": 0
   },
@@ -380,12 +381,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "6pdfza",
-      "fdkdu6",
-      "-ri749c",
-      "-st09hv",
-      "-yd8lpj",
-      "-yi1onw",
       "-oxp8n3",
       "-mldfdj",
       "-ctopef",
@@ -408,7 +403,13 @@
       "qjokh3",
       "2qvsf6",
       "-yi1onw",
-      "8jexik"
+      "8jexik",
+      "-yi1onw",
+      "-cilvl0",
+      "tgmhkf",
+      "-nn78ac",
+      "hwl7ua",
+      "-87vknw"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2144,7 +2145,13 @@
       "qjokh3",
       "2qvsf6",
       "-yi1onw",
-      "8jexik"
+      "8jexik",
+      "-yi1onw",
+      "-cilvl0",
+      "tgmhkf",
+      "-nn78ac",
+      "hwl7ua",
+      "-87vknw"
     ]
   },
   "worksheets_assigned": [
@@ -2162,7 +2169,12 @@
     46,
     54,
     15,
-    5
+    5,
+    56,
+    34,
+    45,
+    8,
+    9
   ],
   "history": [
     {
@@ -5054,6 +5066,16 @@
       "reading_topic": "rhyming-in-stories",
       "book": "1 2 3 Count With Me",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/letters-alphabet"
+    },
+    {
+      "day": 290,
+      "date": "2026-12-03",
+      "focus": "maths",
+      "letter": "Q",
+      "maths_topic": "sorting-by-color",
+      "reading_topic": "picture-walk",
+      "book": "Stellaluna",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/numbers-counting"
     }
   ]
 }
