@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 293,
+  "current_day": 294,
   "phonics": {
     "progression": [
       "S",
@@ -354,7 +354,8 @@
       "feelings-in-stories",
       "feelings-in-stories",
       "favorite-book-revisit",
-      "story-retelling"
+      "story-retelling",
+      "rhyming-in-stories"
     ],
     "current_index": 0,
     "books_read": [
@@ -383,12 +384,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "b21lyb",
-      "qjokh3",
-      "2qvsf6",
-      "-yi1onw",
-      "8jexik",
-      "-yi1onw",
       "-cilvl0",
       "tgmhkf",
       "-nn78ac",
@@ -411,7 +406,13 @@
       "331s5i",
       "j3bl2i",
       "y5vgct",
-      "-j0fvl8"
+      "-j0fvl8",
+      "-yi1onw",
+      "-3n33t4",
+      "rkdu9z",
+      "gixxy9",
+      "qjokh3",
+      "-ctopef"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2171,7 +2172,13 @@
       "331s5i",
       "j3bl2i",
       "y5vgct",
-      "-j0fvl8"
+      "-j0fvl8",
+      "-yi1onw",
+      "-3n33t4",
+      "rkdu9z",
+      "gixxy9",
+      "qjokh3",
+      "-ctopef"
     ]
   },
   "worksheets_assigned": [
@@ -2209,7 +2216,12 @@
     25,
     32,
     59,
-    7
+    7,
+    20,
+    52,
+    36,
+    49,
+    2
   ],
   "history": [
     {
@@ -5141,6 +5153,16 @@
       "reading_topic": "print-awareness",
       "book": "My Family",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/numbers-counting"
+    },
+    {
+      "day": 294,
+      "date": "2026-12-07",
+      "focus": "reading",
+      "letter": "Q",
+      "maths_topic": "subtraction-with-objects",
+      "reading_topic": "find-letters-in-name",
+      "book": "Animals in Winter",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
     }
   ]
 }
