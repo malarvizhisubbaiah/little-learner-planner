@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 294,
+  "current_day": 295,
   "phonics": {
     "progression": [
       "S",
@@ -384,12 +384,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "-cilvl0",
-      "tgmhkf",
-      "-nn78ac",
-      "hwl7ua",
-      "-87vknw",
-      "-yi1onw",
       "6pdfza",
       "-mldfdj",
       "-ri749c",
@@ -412,7 +406,13 @@
       "rkdu9z",
       "gixxy9",
       "qjokh3",
-      "-ctopef"
+      "-ctopef",
+      "-yi1onw",
+      "-91ikis",
+      "fdkdu6",
+      "2qvsf6",
+      "-yi1onw",
+      "8jexik"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2178,7 +2178,13 @@
       "rkdu9z",
       "gixxy9",
       "qjokh3",
-      "-ctopef"
+      "-ctopef",
+      "-yi1onw",
+      "-91ikis",
+      "fdkdu6",
+      "2qvsf6",
+      "-yi1onw",
+      "8jexik"
     ]
   },
   "worksheets_assigned": [
@@ -2221,7 +2227,12 @@
     52,
     36,
     49,
-    2
+    2,
+    58,
+    23,
+    48,
+    38,
+    11
   ],
   "history": [
     {
@@ -5163,6 +5174,16 @@
       "reading_topic": "find-letters-in-name",
       "book": "Animals in Winter",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
+    },
+    {
+      "day": 295,
+      "date": "2026-12-08",
+      "focus": "phonics",
+      "letter": "Q",
+      "maths_topic": "measurement-with-blocks",
+      "reading_topic": "make-a-book",
+      "book": "Stellaluna",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/letters-alphabet"
     }
   ]
 }
