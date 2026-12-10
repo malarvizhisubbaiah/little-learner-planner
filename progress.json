@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 296,
+  "current_day": 297,
   "phonics": {
     "progression": [
       "S",
@@ -356,7 +356,8 @@
       "feelings-in-stories",
       "favorite-book-revisit",
       "story-retelling",
-      "rhyming-in-stories"
+      "rhyming-in-stories",
+      "book-handling"
     ],
     "current_index": 0,
     "books_read": [
@@ -385,12 +386,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "wlk1wd",
-      "-u7g3q8",
-      "c02xxf",
-      "-yi1onw",
-      "-pbto60",
-      "-yi1onw",
       "-oxp8n3",
       "331s5i",
       "j3bl2i",
@@ -413,7 +408,13 @@
       "ycxga8",
       "-stt7ag",
       "cno7ay",
-      "-6o69mx"
+      "-6o69mx",
+      "-yi1onw",
+      "cno7ay",
+      "-mldfdj",
+      "-nn78ac",
+      "-285mf2",
+      "-ri749c"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2191,7 +2192,13 @@
       "ycxga8",
       "-stt7ag",
       "cno7ay",
-      "-6o69mx"
+      "-6o69mx",
+      "-yi1onw",
+      "cno7ay",
+      "-mldfdj",
+      "-nn78ac",
+      "-285mf2",
+      "-ri749c"
     ]
   },
   "worksheets_assigned": [
@@ -2244,7 +2251,12 @@
     31,
     51,
     42,
-    29
+    29,
+    33,
+    40,
+    28,
+    4,
+    53
   ],
   "history": [
     {
@@ -5206,6 +5218,16 @@
       "reading_topic": "point-to-words",
       "book": "Shapes Around Us",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/numbers-counting"
+    },
+    {
+      "day": 297,
+      "date": "2026-12-10",
+      "focus": "reading",
+      "letter": "Q",
+      "maths_topic": "patterns-ABAB",
+      "reading_topic": "story-retelling",
+      "book": "A Bad Case of Stripes",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
     }
   ]
 }
