@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 300,
+  "current_day": 301,
   "phonics": {
     "progression": [
       "S",
@@ -388,12 +388,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "-oxp8n3",
-      "ycxga8",
-      "-stt7ag",
-      "cno7ay",
-      "-6o69mx",
-      "-yi1onw",
       "cno7ay",
       "-mldfdj",
       "-nn78ac",
@@ -416,7 +410,13 @@
       "-kg85v4",
       "-j0fvl8",
       "fdkdu6",
-      "-ctopef"
+      "-ctopef",
+      "-yi1onw",
+      "7eah8l",
+      "-nzj9ge",
+      "j3bl2i",
+      "-yi1onw",
+      "2qvsf6"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2218,7 +2218,13 @@
       "-kg85v4",
       "-j0fvl8",
       "fdkdu6",
-      "-ctopef"
+      "-ctopef",
+      "-yi1onw",
+      "7eah8l",
+      "-nzj9ge",
+      "j3bl2i",
+      "-yi1onw",
+      "2qvsf6"
     ]
   },
   "worksheets_assigned": [
@@ -2231,7 +2237,13 @@
     "https://www.education.com/worksheets/preschool/",
     "https://www.k5learning.com/free-preschool-kindergarten-worksheets/simple-math"
   ],
-  "brain_quest_used": [],
+  "brain_quest_used": [
+    55,
+    20,
+    8,
+    32,
+    2
+  ],
   "history": [
     {
       "day": 1,
@@ -5232,6 +5244,16 @@
       "reading_topic": "connect-story-to-life",
       "book": "Library Lion",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
+    },
+    {
+      "day": 301,
+      "date": "2026-12-14",
+      "focus": "phonics",
+      "letter": "Q",
+      "maths_topic": "ordering-by-size",
+      "reading_topic": "name-recognition",
+      "book": "Clark the Shark",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/letters-alphabet"
     }
   ]
 }
