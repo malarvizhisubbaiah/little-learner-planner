@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 302,
+  "current_day": 303,
   "phonics": {
     "progression": [
       "S",
@@ -360,7 +360,8 @@
       "story-retelling",
       "rhyming-in-stories",
       "book-handling",
-      "make-a-book"
+      "make-a-book",
+      "cover-prediction"
     ],
     "current_index": 0,
     "books_read": [
@@ -389,12 +390,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "g7o4iw",
-      "-u7g3q8",
-      "-pbto60",
-      "-yi1onw",
-      "-yd8lpj",
-      "-yi1onw",
       "-f7nk2v",
       "-mldfdj",
       "-87vknw",
@@ -417,7 +412,13 @@
       "-otqon4",
       "-6o69mx",
       "-lsluj",
-      "gixxy9"
+      "gixxy9",
+      "-yi1onw",
+      "to4cgf",
+      "-mldfdj",
+      "-ri749c",
+      "cbnfsc",
+      "8jexik"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2231,7 +2232,13 @@
       "-otqon4",
       "-6o69mx",
       "-lsluj",
-      "gixxy9"
+      "gixxy9",
+      "-yi1onw",
+      "to4cgf",
+      "-mldfdj",
+      "-ri749c",
+      "cbnfsc",
+      "8jexik"
     ]
   },
   "worksheets_assigned": [
@@ -2254,7 +2261,12 @@
     4,
     33,
     7,
-    23
+    23,
+    58,
+    10,
+    35,
+    41,
+    6
   ],
   "history": [
     {
@@ -5276,6 +5288,16 @@
       "reading_topic": "new-vocabulary-words",
       "book": "The Three Billy Goats Gruff",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/numbers-counting"
+    },
+    {
+      "day": 303,
+      "date": "2026-12-16",
+      "focus": "reading",
+      "letter": "Q",
+      "maths_topic": "finger-counting",
+      "reading_topic": "story-retelling",
+      "book": "Shapes Around Us",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
     }
   ]
 }
