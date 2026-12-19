@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 305,
+  "current_day": 306,
   "phonics": {
     "progression": [
       "S",
@@ -362,7 +362,8 @@
       "rhyming-in-stories",
       "book-handling",
       "make-a-book",
-      "cover-prediction"
+      "cover-prediction",
+      "print-awareness"
     ],
     "current_index": 0,
     "books_read": [
@@ -391,12 +392,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "7eah8l",
-      "-nzj9ge",
-      "j3bl2i",
-      "-yi1onw",
-      "2qvsf6",
-      "-yi1onw",
       "-h95fnj",
       "-otqon4",
       "-6o69mx",
@@ -419,7 +414,13 @@
       "-mldfdj",
       "c02xxf",
       "hwl7ua",
-      "-nn78ac"
+      "-nn78ac",
+      "-yi1onw",
+      "6pdfza",
+      "fdkdu6",
+      "-pbto60",
+      "331s5i",
+      "-ctopef"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2251,7 +2252,13 @@
       "-mldfdj",
       "c02xxf",
       "hwl7ua",
-      "-nn78ac"
+      "-nn78ac",
+      "-yi1onw",
+      "6pdfza",
+      "fdkdu6",
+      "-pbto60",
+      "331s5i",
+      "-ctopef"
     ]
   },
   "worksheets_assigned": [
@@ -2289,7 +2296,12 @@
     9,
     54,
     31,
-    47
+    47,
+    17,
+    39,
+    40,
+    21,
+    53
   ],
   "history": [
     {
@@ -5341,6 +5353,16 @@
       "reading_topic": "story-retelling",
       "book": "1 2 3 Count With Me",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/numbers-counting"
+    },
+    {
+      "day": 306,
+      "date": "2026-12-19",
+      "focus": "reading",
+      "letter": "Q",
+      "maths_topic": "story-problems",
+      "reading_topic": "make-a-book",
+      "book": "Goldilocks and the Three Bears",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
     }
   ]
 }
