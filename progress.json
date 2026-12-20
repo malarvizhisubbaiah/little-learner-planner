@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 306,
+  "current_day": 307,
   "phonics": {
     "progression": [
       "S",
@@ -392,12 +392,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "-h95fnj",
-      "-otqon4",
-      "-6o69mx",
-      "-lsluj",
-      "gixxy9",
-      "-yi1onw",
       "to4cgf",
       "-mldfdj",
       "-ri749c",
@@ -420,7 +414,13 @@
       "fdkdu6",
       "-pbto60",
       "331s5i",
-      "-ctopef"
+      "-ctopef",
+      "-yi1onw",
+      "885ub1",
+      "-mldfdj",
+      "-87vknw",
+      "-yi1onw",
+      "j3bl2i"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2258,7 +2258,13 @@
       "fdkdu6",
       "-pbto60",
       "331s5i",
-      "-ctopef"
+      "-ctopef",
+      "-yi1onw",
+      "885ub1",
+      "-mldfdj",
+      "-87vknw",
+      "-yi1onw",
+      "j3bl2i"
     ]
   },
   "worksheets_assigned": [
@@ -2301,7 +2307,12 @@
     39,
     40,
     21,
-    53
+    53,
+    12,
+    37,
+    46,
+    3,
+    5
   ],
   "history": [
     {
@@ -5363,6 +5374,16 @@
       "reading_topic": "make-a-book",
       "book": "Goldilocks and the Three Bears",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
+    },
+    {
+      "day": 307,
+      "date": "2026-12-20",
+      "focus": "phonics",
+      "letter": "Q",
+      "maths_topic": "number-writing-6-10",
+      "reading_topic": "story-retelling",
+      "book": "Stellaluna",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/letters-alphabet"
     }
   ]
 }
