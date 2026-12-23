@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 309,
+  "current_day": 310,
   "phonics": {
     "progression": [
       "S",
@@ -394,12 +394,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "b21lyb",
-      "-mldfdj",
-      "c02xxf",
-      "hwl7ua",
-      "-nn78ac",
-      "-yi1onw",
       "6pdfza",
       "fdkdu6",
       "-pbto60",
@@ -422,7 +416,13 @@
       "-mldfdj",
       "-ri749c",
       "-nzj9ge",
-      "2qvsf6"
+      "2qvsf6",
+      "-yi1onw",
+      "-smc7sh",
+      "-st09hv",
+      "-6o69mx",
+      "-yi1onw",
+      "8jexik"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2278,7 +2278,13 @@
       "-mldfdj",
       "-ri749c",
       "-nzj9ge",
-      "2qvsf6"
+      "2qvsf6",
+      "-yi1onw",
+      "-smc7sh",
+      "-st09hv",
+      "-6o69mx",
+      "-yi1onw",
+      "8jexik"
     ]
   },
   "worksheets_assigned": [
@@ -2336,7 +2342,12 @@
     28,
     36,
     1,
-    43
+    43,
+    14,
+    27,
+    51,
+    45,
+    38
   ],
   "history": [
     {
@@ -5428,6 +5439,16 @@
       "reading_topic": "story-retelling",
       "book": "Stellaluna",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
+    },
+    {
+      "day": 310,
+      "date": "2026-12-23",
+      "focus": "phonics",
+      "letter": "Q",
+      "maths_topic": "counting-to-15",
+      "reading_topic": "feelings-in-stories",
+      "book": "Carla's Sandwich",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/letters-alphabet"
     }
   ]
 }
