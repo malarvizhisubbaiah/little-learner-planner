@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 311,
+  "current_day": 312,
   "phonics": {
     "progression": [
       "S",
@@ -366,7 +366,8 @@
       "make-a-book",
       "cover-prediction",
       "print-awareness",
-      "name-recognition"
+      "name-recognition",
+      "cover-prediction"
     ],
     "current_index": 0,
     "books_read": [
@@ -395,12 +396,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "885ub1",
-      "-mldfdj",
-      "-87vknw",
-      "-yi1onw",
-      "j3bl2i",
-      "-yi1onw",
       "euaeef",
       "-st09hv",
       "gixxy9",
@@ -423,7 +418,13 @@
       "-liuanj",
       "-stt7ag",
       "-oxp8n3",
-      "-yd8lpj"
+      "-yd8lpj",
+      "-yi1onw",
+      "p3ir4u",
+      "-st09hv",
+      "c02xxf",
+      "cbnfsc",
+      "-pbto60"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2291,7 +2292,13 @@
       "-liuanj",
       "-stt7ag",
       "-oxp8n3",
-      "-yd8lpj"
+      "-yd8lpj",
+      "-yi1onw",
+      "p3ir4u",
+      "-st09hv",
+      "c02xxf",
+      "cbnfsc",
+      "-pbto60"
     ]
   },
   "worksheets_assigned": [
@@ -2304,63 +2311,7 @@
     "https://www.education.com/worksheets/preschool/",
     "https://www.k5learning.com/free-preschool-kindergarten-worksheets/simple-math"
   ],
-  "brain_quest_used": [
-    55,
-    20,
-    8,
-    32,
-    2,
-    52,
-    4,
-    33,
-    7,
-    23,
-    58,
-    10,
-    35,
-    41,
-    6,
-    30,
-    13,
-    48,
-    50,
-    0,
-    29,
-    9,
-    54,
-    31,
-    47,
-    17,
-    39,
-    40,
-    21,
-    53,
-    12,
-    37,
-    46,
-    3,
-    5,
-    15,
-    24,
-    34,
-    44,
-    56,
-    57,
-    28,
-    36,
-    1,
-    43,
-    14,
-    27,
-    51,
-    45,
-    38,
-    11,
-    25,
-    49,
-    59,
-    26
-  ],
+  "brain_quest_used": [],
   "history": [
     {
       "day": 1,
@@ -5471,6 +5422,16 @@
       "reading_topic": "picture-dictionary",
       "book": "The Three Billy Goats Gruff",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/numbers-counting"
+    },
+    {
+      "day": 312,
+      "date": "2026-12-25",
+      "focus": "reading",
+      "letter": "Q",
+      "maths_topic": "sorting-by-shape",
+      "reading_topic": "feelings-in-stories",
+      "book": "My Body",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
     }
   ]
 }
