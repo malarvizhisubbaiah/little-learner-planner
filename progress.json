@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 312,
+  "current_day": 313,
   "phonics": {
     "progression": [
       "S",
@@ -396,12 +396,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "euaeef",
-      "-st09hv",
-      "gixxy9",
-      "hwl7ua",
-      "-j0fvl8",
-      "-yi1onw",
       "y5vgct",
       "-mldfdj",
       "-ri749c",
@@ -424,7 +418,13 @@
       "-st09hv",
       "c02xxf",
       "cbnfsc",
-      "-pbto60"
+      "-pbto60",
+      "-yi1onw",
+      "-3ns982",
+      "-kg85v4",
+      "j3bl2i",
+      "-yi1onw",
+      "-nn78ac"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2298,7 +2298,13 @@
       "-st09hv",
       "c02xxf",
       "cbnfsc",
-      "-pbto60"
+      "-pbto60",
+      "-yi1onw",
+      "-3ns982",
+      "-kg85v4",
+      "j3bl2i",
+      "-yi1onw",
+      "-nn78ac"
     ]
   },
   "worksheets_assigned": [
@@ -2311,7 +2317,13 @@
     "https://www.education.com/worksheets/preschool/",
     "https://www.k5learning.com/free-preschool-kindergarten-worksheets/simple-math"
   ],
-  "brain_quest_used": [],
+  "brain_quest_used": [
+    1,
+    45,
+    51,
+    19,
+    39
+  ],
   "history": [
     {
       "day": 1,
@@ -5432,6 +5444,16 @@
       "reading_topic": "feelings-in-stories",
       "book": "My Body",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/vocabulary"
+    },
+    {
+      "day": 313,
+      "date": "2026-12-26",
+      "focus": "phonics",
+      "letter": "Q",
+      "maths_topic": "big-small-comparison",
+      "reading_topic": "connect-story-to-life",
+      "book": "Enemy Pie",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/letters-alphabet"
     }
   ]
 }
