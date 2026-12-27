@@ -3,7 +3,7 @@
   "child_name": "Little Learner",
   "child_age": "3.5",
   "start_date": "2026-02-17",
-  "current_day": 313,
+  "current_day": 314,
   "phonics": {
     "progression": [
       "S",
@@ -221,7 +221,8 @@
       "number-recognition-4-6",
       "patterns-AABB",
       "patterns-AABB",
-      "more-or-less"
+      "more-or-less",
+      "number-writing-1-5"
     ],
     "current_index": 0
   },
@@ -396,12 +397,6 @@
   "activities_used": {
     "scenarios_used_last_5_days": [
       "-yi1onw",
-      "y5vgct",
-      "-mldfdj",
-      "-ri749c",
-      "-nzj9ge",
-      "2qvsf6",
-      "-yi1onw",
       "-smc7sh",
       "-st09hv",
       "-6o69mx",
@@ -424,7 +419,13 @@
       "-kg85v4",
       "j3bl2i",
       "-yi1onw",
-      "-nn78ac"
+      "-nn78ac",
+      "-yi1onw",
+      "euaeef",
+      "8nu5c7",
+      "-ctopef",
+      "euaeef",
+      "gixxy9"
     ],
     "all_scenarios_hashes": [
       "-x1l3sz",
@@ -2304,7 +2305,13 @@
       "-kg85v4",
       "j3bl2i",
       "-yi1onw",
-      "-nn78ac"
+      "-nn78ac",
+      "-yi1onw",
+      "euaeef",
+      "8nu5c7",
+      "-ctopef",
+      "euaeef",
+      "gixxy9"
     ]
   },
   "worksheets_assigned": [
@@ -2322,7 +2329,12 @@
     45,
     51,
     19,
-    39
+    39,
+    40,
+    55,
+    28,
+    33,
+    8
   ],
   "history": [
     {
@@ -5454,6 +5466,16 @@
       "reading_topic": "connect-story-to-life",
       "book": "Enemy Pie",
       "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/letters-alphabet"
+    },
+    {
+      "day": 314,
+      "date": "2026-12-27",
+      "focus": "maths",
+      "letter": "Q",
+      "maths_topic": "number-writing-1-5",
+      "reading_topic": "predict-what-happens-next",
+      "book": "My Body",
+      "worksheet": "https://www.k5learning.com/free-preschool-kindergarten-worksheets/numbers-counting"
     }
   ]
 }
